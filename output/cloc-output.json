@@ -1,11 +1,11 @@
 {"header" : {
   "cloc_url"           : "github.com/AlDanial/cloc",
   "cloc_version"       : "2.06",
-  "elapsed_seconds"    : 1.28125596046448,
-  "n_files"            : 1435,
-  "n_lines"            : 116491,
-  "files_per_second"   : 1119.99478970602,
-  "lines_per_second"   : 90919.3819147347,
+  "elapsed_seconds"    : 0.799644947052002,
+  "n_files"            : 1428,
+  "n_lines"            : 114953,
+  "files_per_second"   : 1785.79256364279,
+  "lines_per_second"   : 143755.050818228,
   "report_file"        : "../output/cloc-output.json"},
 "TypeScript" :{
   "nFiles": 532,
@@ -18,20 +18,20 @@
   "comment": 1378,
   "code": 30157},
 "Python" :{
-  "nFiles": 74,
-  "blank": 1640,
-  "comment": 442,
-  "code": 10251},
-"JavaScript" :{
-  "nFiles": 62,
-  "blank": 996,
-  "comment": 187,
-  "code": 6861},
+  "nFiles": 73,
+  "blank": 1620,
+  "comment": 441,
+  "code": 10215},
 "C" :{
   "nFiles": 151,
   "blank": 1960,
   "comment": 177,
   "code": 6307},
+"JavaScript" :{
+  "nFiles": 57,
+  "blank": 887,
+  "comment": 184,
+  "code": 5507},
 "SQL" :{
   "nFiles": 5,
   "blank": 65,
@@ -77,16 +77,16 @@
   "blank": 29,
   "comment": 0,
   "code": 175},
-"PowerShell" :{
-  "nFiles": 5,
-  "blank": 15,
-  "comment": 0,
-  "code": 90},
 "Gradle" :{
   "nFiles": 3,
   "blank": 8,
   "comment": 1,
   "code": 82},
+"PowerShell" :{
+  "nFiles": 4,
+  "blank": 13,
+  "comment": 0,
+  "code": 77},
 "Dockerfile" :{
   "nFiles": 3,
   "blank": 23,
@@ -108,7 +108,7 @@
   "comment": 18,
   "code": 0},
 "SUM": {
-  "blank": 14434,
-  "comment": 2939,
-  "code": 99118,
-  "nFiles": 1435} }
+  "blank": 14303,
+  "comment": 2935,
+  "code": 97715,
+  "nFiles": 1428} }
